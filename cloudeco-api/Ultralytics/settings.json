@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "D:\\MONASH\\MODULES\\3rd Semester\\FIT5225 - Cloud Computing and Security\\FIT5225-Ass1\\cloudeco-api\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "38e5133d82b33c6025a3407441d6146cebf3302aed588e082bba320f5d16eba5",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}
